@@ -305,9 +305,8 @@ class ScreenCaptureService : Service() {
                 updateNotification("Streaming to $host:$port")
 
                 while (running.get()) {
-                    synchronized(outputLock) {
-                        if (output !== candidateOutput) break
-                    }
+                    val stillCurrent = synchronized(outputLock) { output === candidateOutput }
+                    if (!stillCurrent) break
                     Thread.sleep(250)
                 }
             } catch (_: Exception) {
