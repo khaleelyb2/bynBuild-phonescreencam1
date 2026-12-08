@@ -12,8 +12,8 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - run: gradle assembleRelease
+      - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: phone-screen-webcam-apk
-          path: app/build/outputs/apk/release/*.apk
+          path: app/build/outputs/apk/debug/*.apk
