@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Phone Screen Webcam</string>
+    <string name="subtitle">Stream this phone\'s display to Windows over USB or Wi-Fi.</string>
+    <string name="connection">Connection</string>
+    <string name="usb_mode">USB (recommended)</string>
+    <string name="wifi_mode">Wi-Fi / LAN</string>
+    <string name="usb_hint">Run “Set up USB” in the Windows app first. USB debugging must be enabled and this PC authorized.</string>
+    <string name="wifi_hint">Both devices must be on the same network. Allow the Windows app through the firewall.</string>
+    <string name="pc_address">PC address</string>
+    <string name="find_pc">Find PC on Wi-Fi</string>
+    <string name="port">Port</string>
+    <string name="quality">Quality</string>
+    <string name="resolution">Resolution</string>
+    <string name="frame_rate">Frame rate</string>
+    <string name="jpeg_quality">JPEG quality</string>
+    <string name="start">Start screen sharing</string>
+    <string name="stop">Stop sharing</string>
+    <string name="status_stopped">Status: stopped</string>
+    <string name="discovery_failed">No PC found. Check Wi-Fi and allow UDP 8099 through the Windows firewall.</string>
+
+    <string-array name="resolutions">
+        <item>720p — lighter</item>
+        <item>1080p — sharper</item>
+    </string-array>
+
+    <string-array name="frame_rates">
+        <item>15 fps — stable</item>
+        <item>30 fps — smooth</item>
+    </string-array>
+
+    <string-array name="qualities">
+        <item>Low (60)</item>
+        <item>Medium (75)</item>
+        <item>High (88)</item>
+    </string-array>
+</resources>
